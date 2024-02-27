@@ -51,3 +51,19 @@
 * As a logged in user, I want to be able to delete my Meal by clicking a Delete button associated with the Meal anywhere it appears.
      * When I'm on the `/meals`, `/meals/:id`, or `/users/:id/meals` pages:
           * I can click "Delete" to permanently delete a Meal I have posted.
+## 2. Food Logs (Entries)
+### Creating Entries
+* As a logged in user, I want to be able to post a food log of what I've eaten.
+     * When I'm on the `/home` page:
+          * I should be able to click on the "Add Log" button.
+          * I can add meals and foods to my Entry
+               * So I can track my daily caloric and macronutrient intake.
+### Viewing Entries
+* As a logged in user, I want to be able to view my Entries for the week.
+     * When I'm on the `/foodlogs` page, I can view my past food logs.
+          * So I can track what I've eaten throughout the week
+### Updating Entries
+* As a logged in user, I want to be able to update my food entry.
+     * When I'm on the `/foodlogs`, or `/foodlogs/:id` pages:
+          * I can click "Edit Log" to make changes to a food entry.
+### Deleting Entries
