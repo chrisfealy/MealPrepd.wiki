@@ -35,3 +35,16 @@
      * When I'm on the `/meals/new` page:
           * I can write and submit a new meal.
                * So that I can share meals with other users and add them to food logs.
+### Viewing Meals
+* As a logged in or logged out user, I want to be able to view meals posted from all users.
+     * When I'm on the `/meals` page:
+          * I can view the most recently posted Meals.
+               * So that I can view a meal's nutritional information.
+* As a logged in or logged out user, I want to be able to view a specific meal.
+     * When I'm on the `/meals/:id` page:
+          * I can view the nutritional information of a meal.
+### Updating Meals
+* As a logged in user, I want to be able to edit my Meals by clicking an Edit button associated with the Meal anywhere it appears.
+     * When I'm on the `/meals`, `/meals/:id`, or `/users/:id/meals` pages:
+          * I can click "Edit" to make changes to Meals I have posted.
+               * So I can fix any errors I make in my Meals.
