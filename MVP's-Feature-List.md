@@ -1,8 +1,8 @@
 # MVP's Feature List
-## 1. Posts
-* Logged-in users can create, view, edit, and delete their posts.
-## 2. Comments
-* Logged-in users can create, view, edit, and delete comments.
+## 1. Meals
+* Logged-in users can create, view, edit, and delete their meals.
+## 2. Journal Entries
+* Logged-in users can create, view, edit, and delete journal entries.
 ## 3. Favorites
 * Logged-in users can like and unlike posts
 ## 4. Following Users
