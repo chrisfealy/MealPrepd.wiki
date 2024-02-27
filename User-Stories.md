@@ -48,3 +48,7 @@
      * When I'm on the `/meals`, `/meals/:id`, or `/users/:id/meals` pages:
           * I can click "Edit" to make changes to Meals I have posted.
                * So I can fix any errors I make in my Meals.
+### Deleting Meals
+* As a logged in user, I want to be able to delete my Meal by clicking a Delete button associated with the Meal anywhere it appears.
+     * When I'm on the `/meals`, `/meals/:id`, or `/users/:id/meals` pages:
+          * I can click "Delete" to permanently delete a Meal I have posted.
