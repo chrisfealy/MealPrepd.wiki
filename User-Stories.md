@@ -29,4 +29,9 @@
           * I can log out of my account and be redirected to a page displaying Meals.
                * So that I can easily log out to keep my information secure.
 
-## Meals
+## 1. Meals
+### Creating Meals
+* As a logged in user, I want to be able to post a new meal
+     * When I'm on the `/meals/new` page:
+          * I can write and submit a new meal.
+               * So that I can share meals with other users and add them to food logs.
