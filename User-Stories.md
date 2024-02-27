@@ -67,3 +67,6 @@
      * When I'm on the `/foodlogs`, or `/foodlogs/:id` pages:
           * I can click "Edit Log" to make changes to a food entry.
 ### Deleting Entries
+* As a logged in user, I want to be able to delete a food entry by clicking a delete button associated with the Entry.
+     * When I'm on the `/foodlogs/:id` page:
+          * I can click "Delete Log" to permanently delete an Entry.
